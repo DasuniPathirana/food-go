@@ -8,8 +8,6 @@ coverage/
 playwright-report/
 test-results/
 *.tsbuildinfo
-.env
-.env.*
 !.env.example
 !**/.env.example
 *.pem
@@ -40,3 +38,4 @@ FOODGO_ASSET_INSTALL.txt
 !apps/web/public/models/world/reward-crates.glb
 !apps/web/public/models/world/park-bench.glb
 !apps/web/public/models/world/street-light.glb
+config.bat
